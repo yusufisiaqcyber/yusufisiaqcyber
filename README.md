@@ -17,6 +17,7 @@ Identity & Access Management in action — a hands-on showcase of SSO, OIDC, LDA
 
 | Skill | Associated Project |
 |---|---|
+| Full-Stack IAM Deployment | [Enterprise Identity Management Platform](https://github.com/yusufisiaqcyber/Enterprise-Identity-Management-Platform) |
 | Single Sign-On (SSO) & OIDC | [Keycloak–Jenkins SSO Integration](https://github.com/yusufisiaqcyber/iam-portfolio) |
 | LDAP Directory Management | [OpenLDAP User Provisioning Lab](https://github.com/yusufisiaqcyber/iam-portfolio) |
 | Role-Based Access Control (RBAC) | [RBAC with Keycloak & Jenkins](https://github.com/yusufisiaqcyber/iam-portfolio) |
