@@ -13,6 +13,20 @@ Identity & Access Management in action — a hands-on showcase of SSO, OIDC, LDA
 
 ---
 
+
+## Certifications
+
+[#certifications](#certifications)
+
+| Certification | Issuer | Status | Relevance |
+| --- | --- | --- | --- |
+| Microsoft Certified: Identity and Access Administrator Associate (SC-300) | Microsoft | 🔄 In progress. | Entra ID, Conditional Access, identity governance, hybrid identity |
+| Google Cybersecurity Professional Certificate | Google / Coursera | [✅ Completed Month Year] | Security fundamentals, risk, SIEM and incident basics |
+
+**Applied in my labs:** the SC-300 domains map directly to my [Entra ID OIDC federation](https://github.com/yusufisiaqcyber/Federating-Jenkins-With-Entra-ID-Over-Https) and [Hybrid Cloud Identity](https://github.com/yusufisiaqcyber/Hybrid-Cloud-Identity-Security-Implementation) projects, so the study and the lab work reinforce each other.
+
+---
+
 ## Skills
 
 | Skill | Associated Project |
