@@ -16,7 +16,6 @@ Identity & Access Management in action — a hands-on showcase of SSO, OIDC, LDA
 
 ## Certifications
 
-[#certifications](#certifications)
 
 | Certification | Issuer | Status | Relevance |
 | --- | --- | --- | --- |
