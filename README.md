@@ -34,6 +34,7 @@ Identity & Access Management in action — a hands-on showcase of SSO, OIDC, LDA
 | Hybrid Cloud Identity, AD Sync & AWS IAM Identity Center | [Hybrid Cloud Identity Security Implementation](https://github.com/yusufisiaqcyber/Hybrid-Cloud-Identity-Security-Implementation) |
 | Enterprise OIDC Federation & PKI/HTTPS | [Federating Jenkins With Entra ID Over HTTPS](https://github.com/yusufisiaqcyber/Federating-Jenkins-With-Entra-ID-Over-Https) |
 | SAML 2.0 Federation, Reverse Proxy & Private CA | [SAML-Based Single Sign-On: Keycloak and Jenkins](https://github.com/yusufisiaqcyber/SAML-Based-Single-Sign-On-Keycloak-and-Jenkins) |
+| Workflow Identity Federation | [Github Actions To AWS Federation with OIDC)](https://github.com/yusufisiaqcyber/GitHub-Actions-to-AWS-Federation-with-OpenID-Connect-OIDC-) |
 | Multi-IdP Identity Brokerage (Entra ID, Okta & Jenkins) | [Identity Brokerage (Entra ID, Okta & Jenkins)](https://github.com/yusufisiaqcyber/Identity-Brokerage-EntraID-Okta-Jenkins) |
 | OIDC Federation, RBAC & API Token Validation | [Keycloak–Jenkins OIDC Federation & Protected API](https://github.com/yusufisiaqcyber/SAML-Based-Single-Sign-On-Keycloak-and-Jenkins) |
 | Joiner–Mover–Leaver (JML) Lifecycle & SCIM 2.0 | [Joiner–Mover–Leaver Simulation Lab](https://github.com/yusufisiaqcyber/Joiner-Mover-Leaver-Simulation-Lab) |
